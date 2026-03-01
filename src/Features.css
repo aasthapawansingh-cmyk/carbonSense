@@ -1,0 +1,289 @@
+.features {
+  display: flex;
+  justify-content: center;
+  gap: 30px;
+  padding: 50px;
+  background-color: #f5f1e8;
+}
+
+.feature-card {
+  background: white;
+  padding: 25px;
+  width: 220px;
+  border-radius: 12px;
+  text-align: center;
+  box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+}
+
+.feature-card .icon {
+  font-size: 40px;
+  margin-bottom: 15px;
+}
+/* --- Add these variables at the TOP of the file if not already there --- */
+:root {
+  --shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+}
+
+/* --- Keep your existing .features and .feature-card code above --- */
+
+/* --- New Merged Section Styling (Add to Bottom) --- */
+.animate-up {
+  animation: slideUp 0.5s ease-out;
+}
+
+@keyframes slideUp {
+  from { opacity: 0; transform: translateY(30px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+.section-header {
+  margin-bottom: 30px;
+  text-align: center;
+}
+
+.suggestion-box {
+  margin-top: 30px;
+  background: #fff;
+  padding: 15px;
+  border-left: 5px solid #28a745;
+  border-radius: 8px;
+  display: inline-block;
+  box-shadow: var(--shadow);
+}
+
+.green-text {
+  color: #28a745;
+  font-weight: bold;
+}
+
+/* Add styling for the calculator cards inside the merged section */
+.calc-grid {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+  flex-wrap: wrap;
+  margin-top: 20px;
+}
+
+.calc-card {
+  background: white;
+  padding: 20px;
+  border-radius: 12px;
+  box-shadow: var(--shadow);
+  min-width: 180px;
+  text-align: center;
+}
+/* --- Login Page Styles --- */
+.auth-container {
+  height: 80vh; /* Adjust height to center on the screen */
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background-color: #f5fdf8; /* Light green-ish background */
+}
+
+.auth-card {
+  background: white;
+  padding: 40px;
+  border-radius: 12px;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.1);
+  width: 100%;
+  max-width: 400px;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  text-align: center;
+}
+
+.auth-card h2 {
+  color: #28a745; /* Matches your Green theme */
+  margin-bottom: 10px;
+}
+
+.auth-card input {
+  padding: 12px;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  font-size: 1rem;
+  outline: none;
+  transition: border-color 0.3s;
+}
+
+.auth-card input:focus {
+  border-color: #28a745;
+}
+
+.btn-green {
+  background-color: #28a745;
+  color: white;
+  border: none;
+  padding: 12px;
+  border-radius: 8px;
+  font-weight: bold;
+  cursor: pointer;
+  font-size: 1rem;
+  transition: background 0.3s;
+}
+
+.btn-green:hover {
+  background-color: #218838;
+}
+/* --- About Page Styles --- */
+.about-container {
+  padding: 80px 10%;
+  background-color: #ffffff;
+  min-height: 90vh;
+  display: flex;
+  justify-content: center;
+}
+
+.about-content {
+  max-width: 900px;
+  text-align: center;
+}
+
+.about-content h1 {
+  font-size: 3rem;
+  margin-bottom: 10px;
+  color: #333;
+}
+
+.subtitle {
+  font-size: 1.2rem;
+  color: #666;
+  margin-bottom: 50px;
+}
+
+.about-grid {
+  display: flex;
+  gap: 30px;
+  margin-bottom: 50px;
+}
+
+.about-card {
+  flex: 1;
+  background: #f9f9f9;
+  padding: 30px;
+  border-radius: 15px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.05);
+  transition: transform 0.3s ease;
+}
+
+.about-card:hover {
+  transform: translateY(-5px);
+}
+
+.about-card h3 {
+  color: #28a745;
+  margin-bottom: 15px;
+}
+
+.team-section {
+  background: #e9f7ef;
+  padding: 40px;
+  border-radius: 20px;
+  margin-top: 20px;
+}
+
+.team-section h2 {
+  color: #1e7e34;
+  margin-bottom: 15px;
+}
+
+/* Reusing the Green Text color from earlier sections */
+.green-text {
+  color: #28a745;
+}
+.comparison-layout {
+  display: flex;
+  gap: 30px;
+  padding: 40px 5%;
+  background: #fdfdfd;
+  flex-wrap: wrap;
+}
+
+/* Mock Map Styling */
+.map-mockup {
+  flex: 1;
+  min-width: 350px;
+  height: 400px;
+  background: #e0e0e0 url('https://upload.wikimedia.org/wikipedia/commons/b/b0/OpenStreetMap_logo.svg') no-repeat center;
+  background-size: contain;
+  border-radius: 15px;
+  position: relative;
+  border: 2px solid #ddd;
+}
+
+.map-overlay {
+  position: absolute;
+  top: 20px;
+  left: 20px;
+  background: white;
+  padding: 10px;
+  border-radius: 5px;
+  box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+}
+
+/* Comparison Cards Styling */
+.comparison-cards {
+  flex: 1;
+  min-width: 350px;
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.route-card {
+  background: white;
+  padding: 20px;
+  border-radius: 10px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.05);
+  transition: 0.3s;
+}
+
+.route-card:hover {
+  transform: scale(1.02);
+}
+
+.route-info h4 {
+  margin: 0;
+  color: #333;
+}
+
+.stat-value {
+  display: block;
+  font-size: 1.4rem;
+  font-weight: bold;
+  color: #2e7d32;
+}/* Styling for Route Lines on the Mock Map */
+.route-line {
+  height: 6px;
+  border-radius: 10px;
+  margin: 10px 0;
+  position: relative;
+}
+
+.green-route {
+  background: #28a745;
+  width: 80%; /* Shorter, more efficient path */
+}
+
+.red-route {
+  background: #dc3545;
+  width: 100%; /* Longer, high-emission path */
+  opacity: 0.6;
+}
+
+/* Enhancing the Route Cards for better comparison */
+.route-card h4 {
+  font-size: 1.1rem;
+  margin-bottom: 5px;
+}
+
+.route-info p {
+  font-size: 0.9rem;
+  color: #666;
+}
